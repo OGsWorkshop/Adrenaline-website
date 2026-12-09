@@ -1,0 +1,57 @@
+﻿:root{
+    --color-background: #1B1B1B;
+    --color-background-weak: #111111;
+    --color-accent: #c5003c;/*#3498DB;*/
+    --color-border: #343434;
+    --color-highlight: rgba(52, 56, 78, 0.5);
+    --color-elevated: #1a1926;
+}
+
+body{
+    background-color:  var(--color-background);
+    color: #ECF0F1;
+}
+
+.border1{
+    border: 1px solid var(--color-border);
+}
+
+.border1-left{
+    border-left: 1px solid var(--color-border);
+}
+
+.border1-top{
+    border-top: 1px solid var(--color-border);
+}
+
+.border1-bottom{
+    border-bottom: 1px solid var(--color-border);
+}
+
+input, select, option, button, textarea {
+    background-color: var(--color-background);
+}
+
+.theme-bg-weak{
+    background-color: var(--color-background-weak);
+}
+
+.theme-accent {
+    background-color: var(--color-accent);
+}
+
+/* Custom TinyMCE Dark Theme*/
+
+.tox-toolbar__primary, .tox-statusbar, .tox-menu, .tox-dialog, .tox-dialog__header, .tox-selectfield select, 
+.tox-textarea, .tox-dialog__footer{
+    background-color: var(--color-background) !important;
+}
+
+code[class*="language-"], pre[class*="language-"]{
+    background-color: var(--color-background);
+}
+
+input, select, option, button, textarea {
+    background-color: rgba(0,0,0,0);
+}
+
