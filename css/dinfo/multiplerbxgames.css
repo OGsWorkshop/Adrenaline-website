@@ -1,0 +1,47 @@
+﻿#instructions{
+    display: flex;
+}
+
+/* FAQ */
+
+#faq #faq .qa {
+    padding: 12px;
+    margin: 12px 0;
+}
+
+#faq .q{
+    margin-left: 38px;
+    position: relative;
+    border: gray;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+#faq .q:before {
+    content: "Q";
+    left: -34px;
+    position: absolute;
+}
+
+#faq .a{
+    margin-right: 38px;
+    position: relative;
+    border: gray;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 12px;
+    text-align: left;
+}
+
+#faq .a:after {
+    content: "A";
+    right: -34px;
+    position: absolute;
+}
+
+#faq hr{
+    margin: 12px 0px;
+    background-color: #dddddd;
+    height: 1px;
+}

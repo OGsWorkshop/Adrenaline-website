@@ -1,0 +1,281 @@
+﻿@media only screen and (max-width: 830px) {
+    body #d_disp{
+        flex-direction: column-reverse;
+    }
+
+    body .description .wrapper {
+        text-align: center;
+    }
+
+    body .description .wrapper img {
+        float: none;
+    }
+
+    body .adbox{
+        display: none !important;
+    }
+
+    body .medialinks{
+        justify-content: space-around;
+        flex-direction: column;
+        position: initial;
+    }
+
+    body .dl-head{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--gap);
+    }
+}
+
+.adsbygoogle[data-full-width-responsive="true"] {
+	text-align: center;
+}
+
+.infosection a{
+    color: rgb(52, 152, 219);
+}
+
+.group1{
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.dl-head h1{
+    margin-bottom: 11px;
+}
+
+.downloadButtons{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.downloadButtons .logo{
+    width: 100px;
+    float: left;
+    margin-right: var(--gap);
+}
+
+.btnDownloadWrapper, .btnDownload, .macos-command-wrapper{
+    width: 100%;
+}
+
+.btnDownload{
+    padding: 12px;
+    background-color: var(--color-accent);
+    color: white;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.patched > p:after {
+    content: " (PENDING FIXES)";
+    font-size: 14px;
+    color: #F57D00;
+}
+
+.macos-command-wrapper{
+    background-color: var(--color-background);
+    justify-content: center;
+}
+
+.macos-command-wrapper input {
+    flex: 1;
+}
+
+.unc{
+    height: 1em;
+    width: 37px;
+    display: inline-block;
+    background-image: url("https://wearedevs.net/images/unc.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    vertical-align: middle;
+}
+
+#d_disp .adbox{
+    display: block;
+    height: 250px;
+}
+
+#d_disp{
+    display: flex; 
+    gap: var(--gap)
+}
+
+main{
+	padding: 12px;
+}
+
+.section{
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+
+#d_boxadvert{
+    border: 1px solid black;
+    margin: 10px;
+    display: inline-block;
+}
+
+.downloadicon{
+    width: 1.16em;
+    height: 1.16em;
+    padding-right: 12px;
+    background-image: url(https://cdn.wearedevs.net/images/icons/w_download.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-right: 12px;
+}
+
+.medialinks{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--gap);
+}
+
+.medialink{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    border-radius: var(--less-round);
+}
+
+.medialink img{
+    margin-right: 8px;
+    width: 1em;
+    height: 1em;
+}
+
+.infosection .adbox{
+    float: right; 
+    margin-left: var(--less-gap);
+}
+
+.url{
+	display: inline-block;
+    height: 16px;
+    width: 16px;
+    background-image: url(https://wearedevs.net/icons/windows.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+}
+
+.android{
+	display: inline-block;
+    height: 17px;
+    width: 17px;
+    background-image: url(https://wearedevs.net/icons/android.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+}
+
+.android-vn{
+	display: inline-block;
+    height: 17px;
+    width: 17px;
+    background-image: url(https://wearedevs.net/images/vietnam-icon.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+}
+
+.ios{
+	display: inline-block;
+    height: 17px;
+    width: 17px;
+    background-image: url(https://wearedevs.net/icons/ios.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+    background-position: center;
+}
+
+.macos{
+	display: inline-block;
+    height: 17px;
+    width: 17px;
+    background-image: url(https://wearedevs.net/icons/apple.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+    background-position: center;
+}
+
+.linux{
+	display: inline-block;
+    height: 17px;
+    width: 17px;
+    background-image: url(https://wearedevs.net/icons/linux.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 5px;
+    background-position: center;
+    color: white;
+}
+
+/* Description */
+
+.description {
+    display: flex;
+    gap: var(--gap);
+    justify-content: center;
+}
+
+.description img {
+    width: 250px;
+    height: 250px;
+    float: left;
+    margin-right: var(--gap);
+}
+
+/* Alt section */
+
+.alt-exploits{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--less-gap);
+    align-items: stretch;
+}
+
+.alt-exploits > a{
+    flex: 1;
+    min-width: 350px;
+}
+
+.alt-exploits h3{
+    font-size: 16px;
+}
+
+.alt-exploits img{
+    float: left;
+    height: 100px;
+    width: 100px;
+    margin-right: var(--less-gap);
+}
+
+/* Thread section */
+
+.thread img {
+    max-width: 100%;
+}
+
